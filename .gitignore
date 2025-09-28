@@ -1,0 +1,9 @@
+
+nextjs/node_modules/
+nextjs/.next/
+
+fastapi/venv/
+fastapi/__pycache__/
+*.pyc
+
+*.env
